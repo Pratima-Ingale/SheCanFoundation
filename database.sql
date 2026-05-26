@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS shecan_db;
+USE shecan_db;
+
+CREATE TABLE IF NOT EXISTS volunteers (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    skill VARCHAR(100),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
